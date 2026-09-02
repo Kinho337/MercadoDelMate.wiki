@@ -17,7 +17,8 @@
 ### 🛒 Apresentar produtos relacionados ao mate;
 ### 📚 Informar sobre costumes e tradições uruguaias;
 ### 🌎 Valorizar a identidade cultural do país.
-### 🧉 3. O mate no Uruguai
+
+## 🧉 3. O mate no Uruguai
 
 ### O mate possui uma presença muito forte na sociedade uruguaia, fazendo parte do cotidiano e da identidade cultural do país.
 
