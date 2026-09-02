@@ -6,53 +6,53 @@
 
 ### A plataforma funciona como uma espécie de loja virtual temática, reunindo produtos, informações e conteúdos culturais relacionados ao chimarrão e aos costumes do país.
 
-## 🎯 2. Objetivo
+##  2. Objetivo
 
 ### O principal objetivo do projeto é apresentar a cultura do Uruguai através do mate, unindo comércio e informação em uma única plataforma.
 
 ### O projeto busca:
 
-### 🇺🇾 Representar a cultura uruguaia;
-### 🧉 Divulgar a tradição do mate no Uruguai;
-### 🛒 Apresentar produtos relacionados ao mate;
-### 📚 Informar sobre costumes e tradições uruguaias;
-### 🌎 Valorizar a identidade cultural do país.
+### - Representar a cultura uruguaia;
+### - Divulgar a tradição do mate no Uruguai;
+### - Apresentar produtos relacionados ao mate;
+### - Informar sobre costumes e tradições uruguaias;
+### - Valorizar a identidade cultural do país.
 
-## 🧉 3. O mate no Uruguai
+##  3. O mate no Uruguai
 
 ### O mate possui uma presença muito forte na sociedade uruguaia, fazendo parte do cotidiano e da identidade cultural do país.
 
 ### No projeto, essa tradição é representada através de produtos como ervas, cuias, bombas e kits, além de conteúdos que explicam os costumes relacionados ao preparo e ao consumo do mate.
 
-## 🛍️ 4. Estrutura do site
+##  4. Estrutura do site
 
 ### O site possui categorias voltadas ao universo do mate:
 
-### Ervas
-### Cuias
-### Girratas
-### Kits
-### Nossa Cultura
+### - Ervas
+### - Cuias
+### - Girratas
+### - Kits
+### - Nossa Cultura
 
 ### Também conta com uma ferramenta de pesquisa, facilitando a localização dos produtos.
 
-## 🌿 5. Ervas
+##  5. Ervas
 
 ### A seção Ervas apresenta uma seleção de ervas-mate disponíveis para os consumidores.
 
 ### A proposta é apresentar produtos de maneira simples, destacando diferentes opções e características.
 
-## 🎁 6. Kits
+##  6. Kits
 
 ### A categoria Kits reúne produtos essenciais para quem deseja começar a tradição do mate.
 
 ### Um exemplo é o Kit Primer Mate, composto por:
 
-### Cuia;
-### Bomba;
-### Erva selecionada.
+### - Cuia;
+### - Bomba;
+### - Erva selecionada.
 
-## 📚 7. Nossa Cultura
+##  7. Nossa Cultura
 
 ### A seção Nossa Cultura apresenta informações sobre a relação entre o mate e a sociedade uruguaia.
 
@@ -60,17 +60,17 @@
 
 ### Essa seção é importante porque mostra que o projeto não busca apenas vender produtos, mas também ensinar e preservar aspectos da cultura uruguaia.
 
-## 🎨 8. Identidade visual
+##  8. Identidade visual
 
 ### A identidade visual do projeto utiliza elementos associados ao Uruguai e à cultura do mate, como:
 
-### 🇺🇾 Referências à cultura uruguaia;
-### 🌿 Folhas de erva-mate;
-### 🧉 Cuia e bomba;
-### Tons naturais, principalmente verde e bege;
-### Elementos visuais tradicionais.
+### - Referências à cultura uruguaia;
+### - Folhas de erva-mate;
+### - Cuia e bomba;
+### - Tons naturais, principalmente verde e bege;
+### = Elementos visuais tradicionais.
 
-## ⭐ 9. Diferencial
+##  9. Diferencial
 
 ### O diferencial do Mercado del Mate é combinar e-commerce e cultura uruguaia.
 
